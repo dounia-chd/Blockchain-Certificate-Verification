@@ -1,0 +1,23 @@
+{
+  "name": "contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts CertificateVerifier (Hardhat + Truffle / Ganache)",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "compile:truffle": "truffle compile",
+    "node:hardhat": "npx hardhat node",
+    "deploy:localhost": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:ganache": "npx hardhat run scripts/deploy.js --network ganache",
+    "migrate:ganache": "truffle migrate --network development",
+    "migrate:8545": "truffle migrate --network local8545",
+    "test": "npx hardhat test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.1",
+    "hardhat": "^2.12.7"
+  }
+}
